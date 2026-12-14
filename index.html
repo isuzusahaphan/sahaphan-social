@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f3">
+  <meta name="description" content="รวม Facebook, TikTok และ YouTube ของอีซูซุสหะภัณฑ์ รถบรรทุกอีซูซุสหะภัณฑ์ อีทซูซุ และ SP Challenge">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ติดตามทุกช่องทางของเรา | อีซูซุสหะภัณฑ์">
+  <meta property="og:description" content="เลือกแบรนด์ แล้วกดติดตามบน Facebook, TikTok หรือ YouTube ได้เลย">
+  <meta property="og:url" content="https://isuzusahaphan.github.io/sahaphan-social/">
+  <title>ติดตามทุกช่องทางของเรา | อีซูซุสหะภัณฑ์</title>
+  <style>
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans Thai", "Leelawadee UI", Tahoma, system-ui, sans-serif;
+  color: #191819;
+  background: #f6f5f3;
+  --red: #bd1022;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+.page {
+  width: min(100% - 2rem, 59rem);
+  margin-inline: auto;
+  padding: clamp(1.8rem, 6vw, 4.5rem) 0 clamp(2rem, 6vw, 4.5rem);
+}
+.intro {
+  margin-bottom: clamp(1.4rem, 4vw, 2.5rem);
+  border-top: 1px solid #d9d6d2;
+}
+.intro::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: .25rem;
+  margin-top: -1px;
+  background: var(--red);
+}
+h1 {
+  margin: .9rem 0 0;
+  max-width: 16ch;
+  font-size: clamp(1.875rem, 5.4vw, 4.2rem);
+  line-height: 1.18;
+  font-weight: 800;
+}
+h1 span { display: block; color: var(--red); }
+.intro p {
+  margin: .65rem 0 0;
+  color: #545052;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.6;
+}
+.brands {
+  display: grid;
+  gap: .8rem;
+}
+.brand {
+  min-width: 0;
+  padding: clamp(.85rem, 2.4vw, 1.35rem);
+  border: 1px solid #e2dedb;
+  border-radius: 1.05rem;
+  background: #fff;
+  box-shadow: 0 2px 4px #25181807;
+}
+.brand-heading {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-height: 2.45rem;
+  margin-bottom: .7rem;
+}
+.brand-heading::before {
+  content: "";
+  align-self: center;
+  flex: 0 0 .22rem;
+  height: 1.35rem;
+  border-radius: 1rem;
+  background: var(--red);
+}
+h2 {
+  margin: 0;
+  font-size: clamp(1.1rem, 3.45vw, 1.45rem);
+  line-height: 1.35;
+  font-weight: 750;
+}
+.channels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.trucks .channels { grid-template-columns: 1fr; }
+.channels a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  min-height: 3rem;
+  padding: .25rem .15rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  font-family: system-ui, sans-serif;
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+  line-height: 1;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.channels a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.channels a:active { transform: translateY(1px); }
+.facebook { background: #eaf2ff; color: #174ba3; }
+.tiktok { background: #f1f0f1; color: #211f21; }
+.youtube { background: #ffeded; color: #a91b21; }
+.platform-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 .95rem;
+  height: .95rem;
+  font-size: 1rem;
+  line-height: 1;
+}
+.facebook .platform-icon { font-family: Arial, sans-serif; font-weight: 900; }
+.tiktok .platform-icon { font-size: 1.1rem; }
+.youtube .platform-icon {
+  height: .68rem;
+  border-radius: .2rem;
+  background: currentColor;
+}
+.youtube .platform-icon::after {
+  content: "";
+  border-block: .16rem solid transparent;
+  border-inline-start: .24rem solid white;
+}
+@media (hover: hover) {
+  .channels a:hover { border-color: currentColor; }
+}
+@media (max-width: 350px) {
+  .page { width: calc(100% - 1.25rem); }
+  .channels a { gap: .15rem; }
+  .platform-icon { flex-basis: .72rem; }
+}
+@media (min-width: 680px) {
+  .brands { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .brand-heading { min-height: 3.1rem; margin-bottom: 1rem; }
+  .channels { gap: .5rem; }
+  .channels a { font-size: .95rem; }
+}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <h1>ติดตามทุกช่องทาง<span>ของเรา</span></h1>
+      <p>เลือกแบรนด์และช่องทางที่คุณอยากติดตาม</p>
+    </header>
+    <div class="brands">
+
+      <article class="brand sahaphan" aria-labelledby="sahaphan">
+        <div class="brand-heading">
+          <h2 id="sahaphan">อีซูซุสหะภัณฑ์</h2>
+        </div>
+        <ul class="channels">
+          <li><a class="facebook" href="https://www.facebook.com/Sahaphanautosale" aria-label="Facebook ของ อีซูซุสหะภัณฑ์"><span aria-hidden="true" class="platform-icon">f</span><span lang="en">Facebook</span></a></li>
+          <li><a class="tiktok" href="https://www.tiktok.com/@isuzu_shp" aria-label="TikTok ของ อีซูซุสหะภัณฑ์"><span aria-hidden="true" class="platform-icon">♪</span><span lang="en">TikTok</span></a></li>
+          <li><a class="youtube" href="https://youtube.com/channel/UC_Age7b0ZTIdCCZTxu_KJ3w" aria-label="YouTube ของ อีซูซุสหะภัณฑ์"><span aria-hidden="true" class="platform-icon"></span><span lang="en">YouTube</span></a></li>
+        </ul>
+      </article>
+
+      <article class="brand trucks" aria-labelledby="trucks">
+        <div class="brand-heading">
+          <h2 id="trucks">รถบรรทุกอีซูซุสหะภัณฑ์</h2>
+        </div>
+        <ul class="channels">
+          <li><a class="facebook" href="https://www.facebook.com/ISUZUTRUCKSHP/" aria-label="Facebook ของ รถบรรทุกอีซูซุสหะภัณฑ์"><span aria-hidden="true" class="platform-icon">f</span><span lang="en">Facebook</span></a></li>
+        </ul>
+      </article>
+
+      <article class="brand eatsuzu" aria-labelledby="eatsuzu">
+        <div class="brand-heading">
+          <h2 id="eatsuzu">อีทซูซุ</h2>
+        </div>
+        <ul class="channels">
+          <li><a class="facebook" href="https://www.facebook.com/profile.php?id=61596707410780" aria-label="Facebook ของ อีทซูซุ"><span aria-hidden="true" class="platform-icon">f</span><span lang="en">Facebook</span></a></li>
+          <li><a class="tiktok" href="https://www.tiktok.com/@eatsuzu71000" aria-label="TikTok ของ อีทซูซุ"><span aria-hidden="true" class="platform-icon">♪</span><span lang="en">TikTok</span></a></li>
+          <li><a class="youtube" href="https://youtube.com/@eatsuzu" aria-label="YouTube ของ อีทซูซุ"><span aria-hidden="true" class="platform-icon"></span><span lang="en">YouTube</span></a></li>
+        </ul>
+      </article>
+
+      <article class="brand challenge" aria-labelledby="challenge">
+        <div class="brand-heading">
+          <h2 id="challenge" lang="en">SP Challenge</h2>
+        </div>
+        <ul class="channels">
+          <li><a class="facebook" href="https://www.facebook.com/profile.php?id=61596922540022" aria-label="Facebook ของ SP Challenge"><span aria-hidden="true" class="platform-icon">f</span><span lang="en">Facebook</span></a></li>
+          <li><a class="tiktok" href="https://www.tiktok.com/@sp_challenge" aria-label="TikTok ของ SP Challenge"><span aria-hidden="true" class="platform-icon">♪</span><span lang="en">TikTok</span></a></li>
+          <li><a class="youtube" href="https://youtube.com/@spchallenge71000" aria-label="YouTube ของ SP Challenge"><span aria-hidden="true" class="platform-icon"></span><span lang="en">YouTube</span></a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
